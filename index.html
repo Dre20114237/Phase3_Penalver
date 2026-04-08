@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Final Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="navbar">
+    <div class="nav-container">
+      <a class="logo" href="#home">CreatorSpace</a>
+      <nav class="nav-links">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#gallery">Gallery</a>
+        <a class="nav-link" href="#about">About & Reviews</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">☰</button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a class="mobile-nav-link active" href="#home">Home</a>
+      <a class="mobile-nav-link" href="#gallery">Gallery</a>
+      <a class="mobile-nav-link" href="#about">About & Reviews</a>
+      <a class="mobile-nav-link" href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="section home-section">
+      <div class="container">
+        <div class="hero">
+          <div class="profile-wrapper">
+            <img
+              class="profile-image"
+              src="Me.jpeg"
+              alt="Creator profile picture"
+            />
+          </div>
+          <h1 class="hero-title">Capture Thy Moment</h1>
+          <p class="hero-subtitle">
+            A website that showcases the best of my work and a place where you can connect with me the creator of said page.
+          </p>
+        </div>
+
+        <div class="artwork-grid">
+          <article class="artwork-item" data-title="Night Sky" data-description="A Photography shot of the city at the night sky" data-date="Featured Showcase">
+            <div class="screenshot-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+            <img src="Showcase1.jpg" alt="Night Sky artwork preview" />
+            <div class="artwork-overlay"></div>
+            <div class="artwork-info">
+              <h3>Night Sky</h3>
+              <p>Small showcase preview • click to inspect</p>
+            </div>
+          </article>
+
+          <article class="artwork-item" data-title="School" data-description="A cool place taken a picture by me on a special area on the school grounds" data-date="Featured Showcase">
+            <div class="screenshot-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+            <img src="Showcase2.jpg" alt="School artwork preview" />
+            <div class="artwork-overlay"></div>
+            <div class="artwork-info">
+              <h3>School Place</h3>
+              <p>Small showcase preview • click to inspect</p>
+            </div>
+          </article>
+
+          <article class="artwork-item" data-title="Inner Gym" data-description="A lively place on the school with the roars of the teams echoing within the building" data-date="Featured Showcase">
+            <div class="screenshot-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+            <img src="Showcase3.jpg" alt="Inner Gym artwork preview" />
+            <div class="artwork-overlay"></div>
+            <div class="artwork-info">
+              <h3>Inner Gym</h3>
+              <p>Small showcase preview • click to inspect</p>
+            </div>
+          </article>
+
+          <article class="artwork-item" data-title="Heights of the School" data-description="This showcases the height of the building of said school grounds showing how large it is" data-date="Featured Showcase">
+            <div class="screenshot-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+            <img src="Showcase4.jpg" alt="Heights of the School artwork preview" />
+            <div class="artwork-overlay"></div>
+            <div class="artwork-info">
+              <h3>Heights of the School</h3>
+              <p>Small showcase preview • click to inspect</p>
+            </div>
+          </article>
+
+          <article class="artwork-item" data-title="School Rooftop" data-description="This showcases the rooftop of the school, I took this photo when I was on top of the school that time" data-date="Featured Showcase">
+            <div class="screenshot-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+            <img src="Showcase5.jpg" alt="School Rooftop artwork preview" />
+            <div class="artwork-overlay"></div>
+            <div class="artwork-info">
+              <h3>School Rooftop</h3>
+              <p>Small showcase preview • click to inspect</p>
+            </div>
+          </article>
+
+          <article class="artwork-item" data-title="Studio Window" data-description="This shows the the sunset on top of a mountain that we climbed" data-date="Featured Showcase">
+            <div class="screenshot-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+            <img src="Showcase6.jpg" alt="Studio window artwork preview" />
+            <div class="artwork-overlay"></div>
+            <div class="artwork-info">
+              <h3>Sundown</h3>
+              <p>Small showcase preview • click to inspect</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  <footer class="footer">
+    <p>© 2026 Capture Thy Moment. Built as a one-page portfolio with gallery, reviews, and email contact.</p>
+  </footer>
+
+  <div class="modal" id="imageModal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">×</button>
+      <div class="modal-inner">
+        <div class="modal-image">
+          <img id="modalImg" src="" alt="Expanded artwork preview">
+        </div>
+        <div class="modal-details">
+          <h3 id="modalTitle">Artwork Title</h3>
+          <p id="modalDesc">Artwork description goes here.</p>
+          <p class="modal-date" id="modalDate">Date</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    const navLinks = document.querySelectorAll('.nav-link, .mobile-nav-link');
+    const sections = document.querySelectorAll('main section');
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileNav = document.getElementById('mobileNav');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileNav.classList.toggle('open');
+    });
+
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileNav.classList.remove('open');
+      });
+    });
+
+    const setActiveLink = () => {
+      let current = 'home';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 120;
+        if (window.scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.toggle('active', link.getAttribute('href') === `#${current}`);
+      });
+    };
+
+    window.addEventListener('scroll', setActiveLink);
+    window.addEventListener('load', setActiveLink);
+
+    const modal = document.getElementById('imageModal');
+    const modalImg = document.getElementById('modalImg');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalDesc = document.getElementById('modalDesc');
+    const modalDate = document.getElementById('modalDate');
+    const modalClose = document.getElementById('modalClose');
+    const clickableCards = document.querySelectorAll('.artwork-item, .gallery-item');
+
+    clickableCards.forEach(card => {
+      card.addEventListener('click', () => {
+        const image = card.querySelector('img');
+        modalImg.src = image.src;
+        modalImg.alt = image.alt;
+        modalTitle.textContent = card.dataset.title || 'Artwork';
+        modalDesc.textContent = card.dataset.description || 'Artwork details.';
+        modalDate.textContent = card.dataset.date || '';
+        modal.classList.add('active');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    const closeModal = () => {
+      modal.classList.remove('active');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    };
+
+    modalClose.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.classList.contains('active')) closeModal();
+    });
+
+    const contactForm = document.getElementById('contactForm');
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const subject = document.getElementById('subject').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      const body = `Hello,\n\nMy name is ${name}.\nMy email is ${email}.\n\n${message}\n\nBest regards,\n${name}`;
+      const mailtoLink = `mailto:creator@example.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = mailtoLink;
+    });
+  </script>
+</body>
+</html>
