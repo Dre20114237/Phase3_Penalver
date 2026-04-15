@@ -39,7 +39,7 @@ html {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    height: 64px;
+    height: 100px;
 }
 
 .logo {
@@ -65,6 +65,7 @@ html {
     border-radius: 6px;
     transition: color 0.3s;
     font-size: 0.875rem;
+    text-decoration: none;
 }
 
 .nav-link:hover,
@@ -99,6 +100,7 @@ html {
     cursor: pointer;
     border-radius: 6px;
     margin-bottom: 0.25rem;
+    text-decoration: none;
 }
 
 .mobile-nav-link:hover,
@@ -110,7 +112,7 @@ html {
 /* Sections */
 .section {
     min-height: 100vh;
-    padding-top: 64px;
+    padding-top: 100px;
 }
 
 .container {
@@ -122,6 +124,152 @@ html {
 /* Home Section */
 .home-section {
     background: linear-gradient(to bottom, #f9fafb, white);
+    padding: 0;
+    position: relative;
+}
+
+/* Hero Showcase Slider */
+.hero-showcase {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.showcase-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation: slideshow 30s infinite;
+}
+
+/* Each slide starts at different times */
+.slide-1 {
+    background-image: url('https://images.unsplash.com/photo-1679590060902-3556e64a676f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkaWdpdGFsJTIwYXJ0JTIwc2NyZWVuc2hvdHxlbnwxfHx8fDE3NzU2Mjg3ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080');
+    animation-delay: 0s;
+}
+
+.slide-2 {
+    background-image: url('https://images.unsplash.com/photo-1673168551797-469882214189?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGFydHdvcmslMjBkaXNwbGF5fGVufDF8fHx8MTc3NTYyODc4Mnww&ixlib=rb-4.1.0&q=80&w=1080');
+    animation-delay: 5s;
+}
+
+.slide-3 {
+    background-image: url('https://images.unsplash.com/photo-1695634183046-fc26d69149ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjcmVhdGl2ZSUyMGRlc2lnbiUyMG1vY2t1cHxlbnwxfHx8fDE3NzU1OTg2NjF8MA&ixlib=rb-4.1.0&q=80&w=1080');
+    animation-delay: 10s;
+}
+
+.slide-4 {
+    background-image: url('https://images.unsplash.com/photo-1694636435043-debf9ba4febb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBpbGx1c3RyYXRpb24lMjBhcnR3b3JrfGVufDF8fHx8MTc3NTU3ODI5OXww&ixlib=rb-4.1.0&q=80&w=1080');
+    animation-delay: 15s;
+}
+
+.slide-5 {
+    background-image: url('https://images.unsplash.com/photo-1652805363265-b8fbf9bbdfac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxncmFwaGljJTIwZGVzaWduJTIwcG9ydGZvbGlvfGVufDF8fHx8MTc3NTUzMjU0MHww&ixlib=rb-4.1.0&q=80&w=1080');
+    animation-delay: 20s;
+}
+
+.slide-6 {
+    background-image: url('https://images.unsplash.com/photo-1764345933933-bd14461f9f7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb2xvcmZ1bCUyMGRpZ2l0YWwlMjBwYWludGluZ3xlbnwxfHx8fDE3NzU2Mjg3ODR8MA&ixlib=rb-4.1.0&q=80&w=1080');
+    animation-delay: 25s;
+}
+
+/* Slideshow animation - fade in, stay, fade out */
+@keyframes slideshow {
+    0% { opacity: 0; }
+    3% { opacity: 1; }
+    17% { opacity: 1; }
+    20% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+/* Overlay for better text readability */
+.showcase-slide::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6));
+}
+
+.showcase-content {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    text-align: center;
+    padding: 2rem;
+    color: white;
+}
+
+.profile-wrapper {
+    margin-bottom: 2rem;
+}
+
+.profile-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Titles Container */
+.showcase-titles {
+    position: relative;
+    height: 5rem;
+    margin-bottom: 1rem;
+}
+
+.showcase-title {
+    position: absolute;
+    top: 10;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    font-size: 4rem;
+    line-height: 1.2;
+    color: white;
+    text-shadow: 2px 2px 20px rgba(0, 0, 0, 0.8);
+    opacity: 0;
+    animation: titleFade 30s infinite;
+}
+
+/* Each title starts at different times to match slides */
+.title-1 { animation-delay: 0s; }
+.title-2 { animation-delay: 5s; }
+.title-3 { animation-delay: 10s; }
+.title-4 { animation-delay: 15s; }
+.title-5 { animation-delay: 20s; }
+.title-6 { animation-delay: 25s; }
+
+/* Title animation - fade in, stay, fade out */
+@keyframes titleFade {
+    0% { opacity: 0; transform: translateX(-50%) translateY(20px); }
+    3% { opacity: 1; transform: translateX(-50%) translateY(0); }
+    17% { opacity: 1; transform: translateX(-50%) translateY(0); }
+    20% { opacity: 0; transform: translateX(-50%) translateY(-20px); }
+    100% { opacity: 0; transform: translateX(-50%) translateY(-20px); }
+}
+
+.showcase-subtitle {
+    font-size: 1.5rem;
+    color: rgba(255, 255, 255, 0.95);
+    max-width: 48rem;
+    margin: 0 auto;
+    text-shadow: 1px 1px 10px rgba(0, 0, 0, 0.8);
 }
 
 .hero {
@@ -686,6 +834,23 @@ html {
         display: block;
     }
 
+    .showcase-title {
+        font-size: 2.5rem;
+    }
+
+    .showcase-titles {
+        height: 4rem;
+    }
+
+    .showcase-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .profile-image {
+        width: 120px;
+        height: 120px;
+    }
+
     .hero-title {
         font-size: 2rem;
     }
@@ -701,6 +866,21 @@ html {
     .artwork-grid,
     .gallery-grid {
         grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .showcase-title {
+        font-size: 2rem;
+    }
+
+    .showcase-titles {
+        height: 3rem;
+    }
+
+    .profile-image {
+        width: 100px;
+        height: 100px;
     }
 }
 
@@ -720,4 +900,19 @@ html {
     .hero-title {
         font-size: 3.75rem;
     }
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.nav-logo {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
 }

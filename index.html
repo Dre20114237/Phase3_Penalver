@@ -9,275 +9,128 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
   <header id="navbar">
     <div class="nav-container">
-      <a class="logo" href="#home">Capture Thy Moment</a>
+      <a class="brand" href="#home">
+        <img class="nav-logo" src="Logo.png" alt="Logo" />
+        <span class="logo">Sacred Vision Studios</span>
+      </a>
+
       <nav class="nav-links">
-        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#home">Showcases</a>
         <a class="nav-link" href="#gallery">Gallery</a>
         <a class="nav-link" href="#about">About & Reviews</a>
         <a class="nav-link" href="#contact">Contact</a>
       </nav>
-      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">☰</button>
-    </div>
-    <div class="mobile-nav" id="mobileNav">
-      <a class="mobile-nav-link active" href="#home">Home</a>
-      <a class="mobile-nav-link" href="#gallery">Gallery</a>
-      <a class="mobile-nav-link" href="#about">About & Reviews</a>
-      <a class="mobile-nav-link" href="#contact">Contact</a>
     </div>
   </header>
 
-  <main>
-    <section id="home" class="section home-section">
-      <div class="container">
-        <div class="hero">
-          <div class="profile-wrapper">
-            <img
-              class="profile-image"
-              src="Me.jpeg"
-              alt="Creator profile picture"
-            />
-          </div>
-          <h1 class="hero-title">Showcases</h1>
-          <p class="hero-subtitle">
-            This shows my work that I have done in the past year or 2, Please show some love and look at them as they are my masterpieces.
-          </p>
-        </div>
+  <!-- HOME -->
+  <section id="home" class="section home-section">
+    <div class="hero-showcase">
 
-        <div class="artwork-grid">
-          <article class="artwork-item" data-title="Night Sky" data-description="A Photography shot of the city at the night sky" data-date="Featured Showcase">
-            <div class="screenshot-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
-            <img src="Showcase1.jpg" alt="Night Sky artwork preview" />
-            <div class="artwork-overlay"></div>
-            <div class="artwork-info">
-              <h3>Night Sky</h3>
-              <p>Small showcase preview • click to inspect</p>
-            </div>
-          </article>
+      <div class="showcase-slide slide-1"></div>
+      <div class="showcase-slide slide-2"></div>
+      <div class="showcase-slide slide-3"></div>
+      <div class="showcase-slide slide-4"></div>
+      <div class="showcase-slide slide-5"></div>
+      <div class="showcase-slide slide-6"></div>
 
-          <article class="artwork-item" data-title="School" data-description="A cool place taken a picture by me on a special area on the school grounds" data-date="Featured Showcase">
-            <div class="screenshot-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
-            <img src="Showcase2.jpg" alt="School artwork preview" />
-            <div class="artwork-overlay"></div>
-            <div class="artwork-info">
-              <h3>School Place</h3>
-              <p>Small showcase preview • click to inspect</p>
-            </div>
-          </article>
-
-          <article class="artwork-item" data-title="Inner Gym" data-description="A lively place on the school with the roars of the teams echoing within the building" data-date="Featured Showcase">
-            <div class="screenshot-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
-            <img src="Showcase3.jpg" alt="Inner Gym artwork preview" />
-            <div class="artwork-overlay"></div>
-            <div class="artwork-info">
-              <h3>Inner Gym</h3>
-              <p>Small showcase preview • click to inspect</p>
-            </div>
-          </article>
-
-          <article class="artwork-item" data-title="Heights of the School" data-description="This showcases the height of the building of said school grounds showing how large it is" data-date="Featured Showcase">
-            <div class="screenshot-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
-            <img src="Showcase4.jpg" alt="Heights of the School artwork preview" />
-            <div class="artwork-overlay"></div>
-            <div class="artwork-info">
-              <h3>Heights of the School</h3>
-              <p>Small showcase preview • click to inspect</p>
-            </div>
-          </article>
-
-          <article class="artwork-item" data-title="School Rooftop" data-description="This showcases the rooftop of the school, I took this photo when I was on top of the school that time" data-date="Featured Showcase">
-            <div class="screenshot-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
-            <img src="Showcase5.jpg" alt="School Rooftop artwork preview" />
-            <div class="artwork-overlay"></div>
-            <div class="artwork-info">
-              <h3>School Rooftop</h3>
-              <p>Small showcase preview • click to inspect</p>
-            </div>
-          </article>
-
-          <article class="artwork-item" data-title="Studio Window" data-description="This shows the the sunset on top of a mountain that we climbed" data-date="Featured Showcase">
-            <div class="screenshot-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
-            <img src="Showcase6.jpg" alt="Studio window artwork preview" />
-            <div class="artwork-overlay"></div>
-            <div class="artwork-info">
-              <h3>Sundown</h3>
-              <p>Small showcase preview • click to inspect</p>
-            </div>
-          </article>
+      <div class="showcase-content">
+        <div class="showcase-titles">
+          <h1 class="showcase-title title-1">Night Sky</h1>
+          <h1 class="showcase-title title-2">School Place</h1>
+          <h1 class="showcase-title title-3">Inner Gym</h1>
+          <h1 class="showcase-title title-4">Heights of the School</h1>
+          <h1 class="showcase-title title-5">School Rooftop</h1>
+          <h1 class="showcase-title title-6">Sunset</h1>
         </div>
       </div>
-    </section>
 
-    <section id="gallery" class="section gallery-section">
-      <div class="container">
-        <div class="section-header">
-          <h2>Gallery</h2>
-          <p>
-            A larger collection of my work, feel free to click around and find more interesting takes by me
-          </p>
-        </div>
+      <p class="showcase-subtitle">
+        Exploring the intersection of art, design, and digital creativity
+      </p>
 
-        <div class="gallery-grid">
-          <article class="gallery-item" data-title="Quiet Horizon" data-description="A wide composition exploring light, mood, and breathing room. This piece is intended to feel reflective and immersive when opened in detail view." data-date="Collection Item • 2026">
-            <img src="Gallery1.jpg" alt="Quiet Horizon artwork" />
-            <div class="gallery-overlay"></div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="section gallery-section">
+    <div class="container">
+
+      <div class="section-header">
+        <h2>Gallery</h2>
+        <p>A larger collection of my work</p>
+      </div>
+
+      <div class="gallery-grid">
+
+        <div class="rope-item">
+          <div class="rope"></div>
+          <article class="gallery-item">
+            <img src="Gallery1.jpg" alt="Quiet Horizon" />
             <div class="gallery-info">
               <h3>Quiet Horizon</h3>
-              <p>Click for full preview and details</p>
+              <p>Artwork</p>
             </div>
           </article>
+        </div>
 
-          <article class="gallery-item" data-title="Food Review" data-description="A photo showcasing the burger I took a picture of which was tasty actually." data-date="Collection Item • 2026">
-            <img src="Gallery2.jpg" alt="Food Review artwork" />
-            <div class="gallery-overlay"></div>
+        <div class="rope-item">
+          <div class="rope"></div>
+          <article class="gallery-item">
+            <img src="Gallery2.jpg" alt="Food Review" />
             <div class="gallery-info">
               <h3>Food Review</h3>
-              <p>Click for full preview and details</p>
+              <p>Artwork</p>
             </div>
           </article>
+        </div>
 
-          <article class="gallery-item" data-title="Restaurant Review" data-description="Photo of the restaurant of were the burger was taken of and eaten, YUMMY" data-date="Collection Item • 2026">
-            <img src="Gallery3.jpg" alt="Restaurant Review artwork" />
-            <div class="gallery-overlay"></div>
+        <div class="rope-item">
+          <div class="rope"></div>
+          <article class="gallery-item">
+            <img src="Gallery3.jpg" alt="Restaurant Review" />
             <div class="gallery-info">
               <h3>Restaurant Review</h3>
-              <p>Click for full preview and details</p>
+              <p>Artwork</p>
             </div>
           </article>
+        </div>
 
-          <article class="gallery-item" data-title="Neko Neko" data-description="A picture taken of where I bought souveniers this is where I took a pic of the packaging" data-date="Collection Item • 2026">
-            <img src="Gallery4.jpg" alt="Neko Neko artwork" />
-            <div class="gallery-overlay"></div>
+        <div class="rope-item">
+          <div class="rope"></div>
+          <article class="gallery-item">
+            <img src="Gallery4.jpg" alt="Neko Neko" />
             <div class="gallery-info">
               <h3>Neko Neko</h3>
-              <p>Click for full preview and details</p>
+              <p>Artwork</p>
             </div>
           </article>
+        </div>
 
-          <article class="gallery-item" data-title="SAMGYUPSAL" data-description="This is a pic of where I ate a samgyupsal with my friend" data-date="Collection Item • 2026">
-            <img src="Gallery5.jpg" alt="SAMGYUPSAL artwork" />
-            <div class="gallery-overlay"></div>
+        <div class="rope-item">
+          <div class="rope"></div>
+          <article class="gallery-item">
+            <img src="Gallery5.jpg" alt="SAMGYUPSAL" />
             <div class="gallery-info">
               <h3>SAMGYUPSAL</h3>
-              <p>Click for full preview and details</p>
-            </div>
-          </article>
-
-          <article class="gallery-item" data-title="Upper Mountain" data-description="A picture of the mountain I climbed with my friends showcasing a tree and the clouds" data-date="Collection Item • 2026">
-            <img src="Gallery6.jpg" alt="Upper Mountain artwork" />
-            <div class="gallery-overlay"></div>
-            <div class="gallery-info">
-              <h3>Upper Mountain</h3>
-              <p>Click for full preview and details</p>
+              <p>Artwork</p>
             </div>
           </article>
         </div>
+
       </div>
-    </section>
+
+    </div>
+  </section>
 
   <footer class="footer">
-    <p>© 2026 Capture Thy Moment. a visual studio of my work Andre Penalver</p>
+    <p>© 2026 Sacred Visual Studios — Andre Penalver</p>
   </footer>
 
-  <div class="modal" id="imageModal" aria-hidden="true">
-    <div class="modal-content">
-      <button class="modal-close" id="modalClose" aria-label="Close modal">×</button>
-      <div class="modal-inner">
-        <div class="modal-image">
-          <img id="modalImg" src="" alt="Expanded artwork preview">
-        </div>
-        <div class="modal-details">
-          <h3 id="modalTitle">Artwork Title</h3>
-          <p id="modalDesc">Artwork description goes here.</p>
-          <p class="modal-date" id="modalDate">Date</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
-    const navLinks = document.querySelectorAll('.nav-link, .mobile-nav-link');
-    const sections = document.querySelectorAll('main section');
-    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-    const mobileNav = document.getElementById('mobileNav');
-
-    mobileMenuBtn.addEventListener('click', () => {
-      mobileNav.classList.toggle('open');
-    });
-
-    navLinks.forEach(link => {
-      link.addEventListener('click', () => {
-        mobileNav.classList.remove('open');
-      });
-    });
-
-    const setActiveLink = () => {
-      let current = 'home';
-      sections.forEach(section => {
-        const sectionTop = section.offsetTop - 120;
-        if (window.scrollY >= sectionTop) {
-          current = section.getAttribute('id');
-        }
-      });
-
-      navLinks.forEach(link => {
-        link.classList.toggle('active', link.getAttribute('href') === `#${current}`);
-      });
-    };
-
-    window.addEventListener('scroll', setActiveLink);
-    window.addEventListener('load', setActiveLink);
-
-    const modal = document.getElementById('imageModal');
-    const modalImg = document.getElementById('modalImg');
-    const modalTitle = document.getElementById('modalTitle');
-    const modalDesc = document.getElementById('modalDesc');
-    const modalDate = document.getElementById('modalDate');
-    const modalClose = document.getElementById('modalClose');
-    const clickableCards = document.querySelectorAll('.artwork-item, .gallery-item');
-
-    clickableCards.forEach(card => {
-      card.addEventListener('click', () => {
-        const image = card.querySelector('img');
-        modalImg.src = image.src;
-        modalImg.alt = image.alt;
-        modalTitle.textContent = card.dataset.title || 'Artwork';
-        modalDesc.textContent = card.dataset.description || 'Artwork details.';
-        modalDate.textContent = card.dataset.date || '';
-        modal.classList.add('active');
-        modal.setAttribute('aria-hidden', 'false');
-        document.body.style.overflow = 'hidden';
-      });
-    });
-
-    const closeModal = () => {
-      modal.classList.remove('active');
-      modal.setAttribute('aria-hidden', 'true');
-      document.body.style.overflow = '';
-    };
-
-    modalClose.addEventListener('click', closeModal);
-    modal.addEventListener('click', (e) => {
-      if (e.target === modal) closeModal();
-    });
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && modal.classList.contains('active')) closeModal();
-    });
-
-    const contactForm = document.getElementById('contactForm');
-    contactForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const name = document.getElementById('name').value.trim();
-      const email = document.getElementById('email').value.trim();
-      const subject = document.getElementById('subject').value.trim();
-      const message = document.getElementById('message').value.trim();
-
-      const body = `Hello,\n\nMy name is ${name}.\nMy email is ${email}.\n\n${message}\n\nBest regards,\n${name}`;
-      const mailtoLink = `mailto:creator@example.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-      window.location.href = mailtoLink;
-    });
-  </script>
 </body>
 </html>
