@@ -3,32 +3,39 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Final Project</title>
+  <title>Sacred Vision Studios</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
   <header id="navbar">
     <div class="nav-container">
-      <a class="brand" href="#home">
+      <a class="brand" href="index.html">
         <img class="nav-logo" src="Logo.png" alt="Logo" />
         <span class="logo">Sacred Vision Studios</span>
       </a>
-
       <nav class="nav-links">
-        <a class="nav-link" href="#home">Showcases</a>
-        <a class="nav-link" href="#gallery">Gallery</a>
-        <a class="nav-link" href="#about">About & Reviews</a>
-        <a class="nav-link" href="#contact">Contact</a>
+        <a class="nav-link active" href="index.html">Home</a>
+        <a class="nav-link" href="gallery.html">Gallery</a>
+        <a class="nav-link" href="packages.html">Packages</a>
+        <a class="nav-link" href="reviews.html">Reviews</a>
+        <a class="nav-link" href="contact.html">Contact</a>
       </nav>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">&#9776;</button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a class="mobile-nav-link active" href="index.html">Home</a>
+      <a class="mobile-nav-link" href="gallery.html">Gallery</a>
+      <a class="mobile-nav-link" href="packages.html">Packages</a>
+      <a class="mobile-nav-link" href="reviews.html">Reviews</a>
+      <a class="mobile-nav-link" href="contact.html">Contact</a>
     </div>
   </header>
 
-  <!-- HOME -->
+  <!-- HOME — full-screen slideshow -->
   <section id="home" class="section home-section">
     <div class="hero-showcase">
 
@@ -40,6 +47,7 @@
       <div class="showcase-slide slide-6"></div>
 
       <div class="showcase-content">
+        <img class="profile-image" src="Me.jpeg" alt="Andre Penalver" />
         <div class="showcase-titles">
           <h1 class="showcase-title title-1">Night Sky</h1>
           <h1 class="showcase-title title-2">School Place</h1>
@@ -48,89 +56,22 @@
           <h1 class="showcase-title title-5">School Rooftop</h1>
           <h1 class="showcase-title title-6">Sunset</h1>
         </div>
+        <p class="showcase-desc">A photography portfolio by Andre Penalver — capturing the beauty in everyday moments.</p>
+        <div class="showcase-btns">
+          <a class="btn-primary" href="gallery.html">View Gallery</a>
+          <a class="btn-secondary" href="packages.html">See Packages</a>
+        </div>
       </div>
 
-      <p class="showcase-subtitle">
-        Exploring the intersection of art, design, and digital creativity
-      </p>
-
-    </div>
-  </section>
-
-  <!-- GALLERY -->
-  <section id="gallery" class="section gallery-section">
-    <div class="container">
-
-      <div class="section-header">
-        <h2>Gallery</h2>
-        <p>A larger collection of my work</p>
-      </div>
-
-      <div class="gallery-grid">
-
-        <div class="rope-item">
-          <div class="rope"></div>
-          <article class="gallery-item">
-            <img src="Gallery1.jpg" alt="Quiet Horizon" />
-            <div class="gallery-info">
-              <h3>Quiet Horizon</h3>
-              <p>Artwork</p>
-            </div>
-          </article>
-        </div>
-
-        <div class="rope-item">
-          <div class="rope"></div>
-          <article class="gallery-item">
-            <img src="Gallery2.jpg" alt="Food Review" />
-            <div class="gallery-info">
-              <h3>Food Review</h3>
-              <p>Artwork</p>
-            </div>
-          </article>
-        </div>
-
-        <div class="rope-item">
-          <div class="rope"></div>
-          <article class="gallery-item">
-            <img src="Gallery3.jpg" alt="Restaurant Review" />
-            <div class="gallery-info">
-              <h3>Restaurant Review</h3>
-              <p>Artwork</p>
-            </div>
-          </article>
-        </div>
-
-        <div class="rope-item">
-          <div class="rope"></div>
-          <article class="gallery-item">
-            <img src="Gallery4.jpg" alt="Neko Neko" />
-            <div class="gallery-info">
-              <h3>Neko Neko</h3>
-              <p>Artwork</p>
-            </div>
-          </article>
-        </div>
-
-        <div class="rope-item">
-          <div class="rope"></div>
-          <article class="gallery-item">
-            <img src="Gallery5.jpg" alt="SAMGYUPSAL" />
-            <div class="gallery-info">
-              <h3>SAMGYUPSAL</h3>
-              <p>Artwork</p>
-            </div>
-          </article>
-        </div>
-
-      </div>
+      <p class="showcase-subtitle">Exploring the intersection of art, design, and digital creativity</p>
 
     </div>
   </section>
 
   <footer class="footer">
-    <p>© 2026 Sacred Visual Studios — Andre Penalver</p>
+    <p>&copy; 2026 Sacred Vision Studios &mdash; Andre Penalver</p>
   </footer>
 
+  <script src="javascript.js"></script>
 </body>
 </html>
